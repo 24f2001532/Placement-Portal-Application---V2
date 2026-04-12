@@ -1,0 +1,169 @@
+/* Global CSS Variables & Overrides */
+:root {
+  --brand-maroon: #7b1113; /* Deep Premium IIT Madras Maroon */
+  --accent-gold: #c39b4b; /* Subtle Institutional Gold */
+  --bg-cream: #FCFAF8; /* Warm academic white */
+  --text-primary: #1e1e1e;
+  --text-muted: #5c5c5c;
+  --card-border: #F3EBEB;
+  
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  background-color: var(--bg-cream);
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Navbar Upgrades */
+.navbar {
+  background-color: var(--brand-maroon) !important;
+  box-shadow: 0 4px 20px rgba(123, 17, 19, 0.15);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--bg-cream) !important;
+}
+.navbar-nav .nav-link {
+  color: #E2C2C2 !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: var(--accent-gold) !important;
+}
+
+/* Cards Micro- interactions */
+.card {
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(123, 17, 19, 0.03);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(123, 17, 19, 0.08);
+}
+
+.card-title {
+  color: var(--brand-maroon);
+  font-weight: 700;
+}
+
+/* Button Refinements */
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.2s ease;
+  font-family: var(--font-heading);
+}
+
+.btn-primary {
+  background-color: var(--brand-maroon);
+  border-color: var(--brand-maroon);
+}
+
+.btn-primary:hover {
+  background-color: #5c0d0f;
+  border-color: #5c0d0f;
+  transform: translateY(-1px);
+}
+
+.btn-success {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #a4823d;
+  border-color: #a4823d;
+  transform: translateY(-1px);
+}
+
+/* Tab Navigation Adjustments */
+.nav-tabs {
+  border-bottom: 2px solid var(--card-border);
+}
+
+.nav-tabs .nav-link {
+  border: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  font-family: var(--font-heading);
+  transition: color 0.2s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  border: none;
+  color: var(--brand-maroon);
+  background-color: transparent;
+}
+
+.nav-tabs .nav-link.active {
+  border: none;
+  border-bottom: 3px solid var(--accent-gold);
+  color: var(--brand-maroon);
+  background-color: transparent;
+}
+
+/* Input Styles */
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  padding: 0.6rem 1rem;
+  background-color: var(--bg-cream);
+  transition: border-color 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 0 3px rgba(195, 155, 75, 0.15);
+}
+
+/* Table Design */
+.table {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.02);
+}
+.table thead th {
+  font-family: var(--font-heading);
+  color: var(--text-muted);
+  border-bottom: 2px solid var(--card-border);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  padding: 1rem;
+}
+.table tbody td {
+  padding: 1.25rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--card-border);
+}
